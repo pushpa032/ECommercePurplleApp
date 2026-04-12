@@ -10,16 +10,16 @@ const carouselRoutes = require("./routes/carouselRoutes");
 const Razorpay=require("razorpay");
 const OrderModel = require("./models/order");
 const sendMail = require("./controllers/sendEmail");
-const  {placeOrder} = require("./controllers/orderController");
-const {statusChange} = require("./controllers/statusChange");
+const  {placeOrder} = require("./controllers/Ordercontroller");
+const {statusChange} = require("./controllers/StatusChange");
 //const FavouriteModel = require("./models/favourite");
 
 const app = express();
 
-const port = process.env.PORT;
+const port = process.env.PORT || 5000;
 
 require('dotenv').config();
-require("dotenv").config
+require("dotenv").config();
 
 const cors = require("cors");
 app.use(cors());
@@ -365,8 +365,8 @@ app.post("/verify", (req, res) => {
 
 
 
-app.listen(5000, () => {
-  console.log("Server running on port 5000");
+app.listen(port, () => {
+  console.log(`Server running on port ${port}`);
 });
 
 
