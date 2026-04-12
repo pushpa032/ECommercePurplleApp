@@ -10,8 +10,8 @@ const carouselRoutes = require("./routes/carouselRoutes");
 const Razorpay=require("razorpay");
 const OrderModel = require("./models/order");
 const sendMail = require("./controllers/sendEmail");
-const  {placeOrder} = require("./controllers/Ordercontroller");
-const {statusChange} = require("./controllers/StatusChange");
+const  {placeOrder} = require("./controllers/orderController");
+const {statusChange} = require("./controllers/statusChange");
 //const FavouriteModel = require("./models/favourite");
 
 const app = express();
